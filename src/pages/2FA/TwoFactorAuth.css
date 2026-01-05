@@ -1,12 +1,12 @@
 /* General Layout */
 .two-factor-container {
-    width: 100vw;
+  width: 100vw;
   height: 100vh;
   background: #ffffff;
   display: flex;
   flex-direction: column;
-  justify-content: center;  /* vertikal tengah */
-  align-items: center;      /* horizontal tengah */
+  justify-content: center; /* vertikal tengah */
+  align-items: center; /* horizontal tengah */
   padding: 20px;
   box-sizing: border-box;
 }
@@ -17,11 +17,11 @@
   flex-direction: column;
   align-items: center;
   gap: 0.5rem;
-  margin-bottom: 2.5rem; 
+  margin-bottom: 2.5rem;
 }
 
 .two-factor-branding h1 {
- font-weight: 700;
+  font-weight: 700;
   font-size: 36px;
   margin: 0;
   color: #000000;
@@ -31,7 +31,7 @@
   font-weight: 400;
   font-size: 20px;
   margin: 0;
-    color: #000000;
+  color: #000000;
 }
 
 /* Card */

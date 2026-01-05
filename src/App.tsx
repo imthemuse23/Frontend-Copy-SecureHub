@@ -10,7 +10,7 @@ import { Login } from "./pages/Login/Login";
 import TwoFactorAuth from "./pages/2FA/TwoFactorAuth";
 import NotFound from "./pages/NotFound";
 import Dashboard from "./pages/Dashboard/Dashboard";
-import AntiPhishing from "./pages/AntiPhishing/AntiPhising";
+import AntiPhishing from "./pages/AntiPhising/AntiPhising";
 import { Routes, Route } from "react-router-dom";
 import { Toaster } from "sonner";
 import UrlAnalysis from "./pages/Analysis/Analysis";
@@ -21,7 +21,7 @@ import RestoreSuccess from "./pages/Restore/Success";
 import DeleteSuccess from "./pages/Delete/Success";
 import AdminPanel from "./pages/AdminPanel/AdminPanel";
 import UserManagement from "./pages/UserManagement/UserManagement";
-import Statistics from "./pages/Statistics&Reports/Statistics";
+import Statistics from "./pages/Statistics & Reports/Statistics";
 import Monitoring from "./pages/Monitoring & Notification/Monitoring";
 
 
